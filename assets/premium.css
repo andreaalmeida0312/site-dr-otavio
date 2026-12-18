@@ -27,3 +27,9 @@ h2 { font-size: clamp(1.95rem, 3.2vw, 2.8rem) !important; line-height: 1.1 !impo
   .floating-cta:hover { background: #243B4A !important; }
 }
 .header-cta { font-size: .72rem !important; letter-spacing: .1em !important; text-transform: uppercase !important; padding-top: 13px !important; padding-bottom: 13px !important; }
+
+/* Rodapé: links para as redes e perfis do médico */
+footer .footer-social{display:flex; flex-wrap:wrap; justify-content:flex-start; gap:12px 22px; flex:0 0 100%; width:100%; margin:10px 0 6px; padding:0;}
+footer .footer-social a{display:inline-flex; align-items:center; gap:8px; color:var(--off-white,#F2F3F1); font-size:.82rem; letter-spacing:.04em; text-decoration:none; opacity:.86; transition:opacity .2s,color .2s;}
+footer .footer-social a:hover,footer .footer-social a:focus-visible{opacity:1; color:#C28A61;}
+footer .footer-social svg{width:18px; height:18px; flex:none;}
