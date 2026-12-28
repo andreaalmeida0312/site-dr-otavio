@@ -41,6 +41,7 @@
   // Onde, na página, o visitante clicou (para saber qual botão traz mais contatos)
   function localDoClique(el) {
     if (el.closest('.floating-cta')) return 'flutuante';
+    if (el.closest('.hd-aside')) return 'lateral';
     if (el.closest('.mobile-menu')) return 'menu_celular';
     if (el.closest('.header-cta-mobile')) return 'cabecalho_celular';
     if (el.closest('.header-cta, header, .site-header')) return 'cabecalho';
@@ -556,6 +557,41 @@
   .hd-ref summary{font-size:.92rem; padding:14px 8px;}
   .hd-ref ul{margin:0 8px 18px 28px; color:var(--aco);}
   .hd-ref li{margin-bottom:6px;}
+  /* artigo: espaço entre blocos, coluna lateral no computador e atalhos no celular */
+  #sintomas{padding:52px 0 0; scroll-margin-top:50px;}
+  #sem-cirurgia{padding-top:44px; scroll-margin-top:50px;}
+  #sem-cirurgia .wrap > .eyebrow{border-top:1px solid var(--areia); padding-top:40px;}
+  #sintomas .guia-chips{margin:4px 0 26px;}
+  .hd-aside{display:none;}
+  @media(max-width:560px){
+    #sintomas .guia-chips{flex-wrap:nowrap; overflow-x:auto; margin-right:-24px; padding:0 24px 6px 0; scrollbar-width:none;}
+    #sintomas .guia-chips a{flex:none; white-space:nowrap;}
+  }
+  @media(min-width:900px) and (max-width:1099px){ .hd-layout{max-width:868px; margin:0 auto;} }
+  @media(min-width:900px){
+    #avaliacao .check-list{max-width:none; grid-template-columns:1fr 1fr; column-gap:48px;}
+    #duvidas .wrap{display:grid; grid-template-columns:320px minmax(0,1fr); grid-template-rows:auto 1fr; column-gap:56px;}
+    #duvidas .wrap > .eyebrow, #duvidas .wrap > h2{grid-column:1;}
+    #duvidas .faq-wrap{grid-column:2; grid-row:1 / span 2; margin-top:0 !important; max-width:none;}
+  }
+  @media(min-width:1100px){
+    .hd-layout{max-width:var(--maxw); margin:0 auto; padding:0 24px; display:grid; grid-template-columns:minmax(0,1fr) 300px; column-gap:56px;}
+    .hd-main{min-width:0;}
+    .hd-main .wrap{max-width:none; padding:0;}
+    #sintomas .guia-chips{display:none;}
+    .hd-aside{display:block; padding:52px 0 72px;}
+    .hd-aside-in{position:sticky; top:92px; max-height:calc(100vh - 108px); overflow:auto; scrollbar-width:thin;}
+    .hd-card{background:var(--branco); border-top:3px solid var(--cobre); padding:20px; margin-bottom:22px;}
+    .hd-card strong{display:block; font-family:'Sora',sans-serif; font-weight:600; font-size:1rem; line-height:1.3; margin-bottom:8px;}
+    .hd-card p{font-size:.86rem; color:var(--aco); line-height:1.5; margin-bottom:10px;}
+    .hd-card .btn{width:100%; min-height:46px; padding:12px 8px; font-size:.74rem; letter-spacing:.04em; white-space:nowrap;}
+    .hd-card .hd-estrelas{display:block; margin-top:12px; font-size:.84rem; color:var(--aco); text-decoration:none; text-align:center;}
+    .hd-card .hd-estrelas b{color:var(--cobre);}
+    .hd-aside .hd-toc-t{font-family:'Sora',sans-serif; font-weight:600; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--cobre); margin-bottom:6px;}
+    .hd-aside .guia-chips{display:block;}
+    .hd-aside .guia-chips a{display:block; border:0; border-left:2px solid var(--areia); border-radius:0; background:none; padding:5px 0 5px 14px; font-size:.9rem; color:var(--aco);}
+    .hd-aside .guia-chips a:hover{border-left-color:var(--cobre); color:var(--ardosia);}
+  }
 </style>
 <script>
 (function(){
@@ -715,11 +751,22 @@
   </div>
 </section>
 
+<div class="hd-layout">
+<div class="hd-main">
 <section class="guia" id="sintomas">
   <div class="wrap">
     <p class="eyebrow">O que é e o que se sente</p>
     <h2>Sintomas de hérnia de disco: onde dói?</h2>
     <p class="guia-intro"><strong>Hérnia de disco é o deslocamento de parte do disco que fica entre duas vértebras.</strong> Quando esse material irrita ou comprime um nervo, a dor costuma “caminhar”: desce para a perna, na hérnia lombar, ou para o braço, na hérnia cervical. Muitas hérnias não causam sintoma nenhum.</p>
+    <nav class="guia-chips" aria-label="Atalhos desta página">
+      <a href="#cervical">Cervical</a>
+      <a href="#sem-cirurgia">Preciso operar?</a>
+      <a href="#hd-diagnostico">Exames</a>
+      <a href="#hd-crise">Quanto dura</a>
+      <a href="#hd-tratamento">Tratamento</a>
+      <a href="#hd-cirurgia">Quando operar</a>
+      <a href="#sinais-de-alerta">Sinais de alerta</a>
+    </nav>
     <ul class="hd-lista">
       <li>Dor na lombar que desce pela nádega e pela perna (ciática), muitas vezes mais forte na perna do que nas costas.</li>
       <li>Dor no pescoço que desce para o ombro, o braço ou a mão.</li>
@@ -782,17 +829,6 @@
     </div>
 
     <div class="guia-tools">
-      <nav class="guia-chips" aria-label="Atalhos desta explicação">
-        <a href="#sintomas">Sintomas</a>
-        <a href="#cervical">Cervical</a>
-        <a href="#hd-diagnostico">Exames</a>
-        <a href="#hd-crise">Quanto dura</a>
-        <a href="#hd-piora">O que piora</a>
-        <a href="#hd-regride">Tem cura?</a>
-        <a href="#hd-tratamento">Tratamento</a>
-        <a href="#hd-cirurgia">Quando operar</a>
-        <a href="#sinais-de-alerta">Sinais de alerta</a>
-      </nav>
       <button class="guia-toggle" type="button" data-guia-toggle>Abrir todas</button>
     </div>
 
@@ -930,22 +966,30 @@
   </div>
 </section>
 
-<section class="signs">
-  <div class="wrap">
-    <p class="eyebrow">Quando buscar avaliação</p>
-    <h2>Você se identifica com algum destes sinais?</h2>
-    <p class="section-lead">A hérnia de disco pode ou não causar sintomas, e o quadro varia de pessoa para pessoa. Uma avaliação médica é o caminho para entender o que está acontecendo.</p>
-    <ul class="sign-list">
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Dor que irradia da lombar para a perna, ou do pescoço para o braço</li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Formigamento ou dormência em uma perna, pé, braço ou mão</li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Fraqueza muscular perceptível em uma perna ou braço</li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Dor que piora ao sentar, tossir ou espirrar</li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Dor lombar ou cervical persistente, com ou sem irradiação</li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Diagnóstico de hérnia de disco em exame de imagem que você quer entender melhor</li>
-    </ul>
-    <p class="fine-note">Os sinais variam de pessoa para pessoa. Somente a consulta médica pode definir o diagnóstico e a conduta adequada. Em caso de dor intensa e repentina, perda de força nas pernas ou dificuldade para controlar urina ou fezes, procure um pronto atendimento.</p>
+</div>
+<aside class="hd-aside" aria-label="Agendamento e índice da página">
+  <div class="hd-aside-in">
+    <div class="hd-card">
+      <strong>Avaliação de hérnia de disco</strong>
+      <p>Dr. Otávio Vitório<br>Ortopedista e cirurgião de coluna<br>CRM-MG 86882 · RQE 62889</p>
+      <p>Consulta particular · R$ 600<br>Prado, Belo Horizonte</p>
+      <a class="btn btn-primary" href="https://wa.me/5531986535956?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20de%20h%C3%A9rnia%20de%20disco%20com%20o%20Dr.%20Ot%C3%A1vio%20Vit%C3%B3rio." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+      <a class="hd-estrelas" href="#depoimentos"><b>★★★★★</b> 126 avaliações de pacientes</a>
+    </div>
+    <p class="hd-toc-t">Nesta página</p>
+    <nav class="guia-chips" aria-label="Nesta página">
+      <a href="#sintomas">Sintomas e onde dói</a>
+      <a href="#cervical">Hérnia cervical</a>
+      <a href="#sem-cirurgia">Preciso operar?</a>
+      <a href="#hd-diagnostico">Exames</a>
+      <a href="#hd-crise">Quanto dura a crise</a>
+      <a href="#hd-tratamento">Tratamento</a>
+      <a href="#hd-cirurgia">Quando operar</a>
+      <a href="#sinais-de-alerta">Sinais de alerta</a>
+    </nav>
   </div>
-</section>
+</aside>
+</div>
 
 <section id="avaliacao">
   <div class="wrap">
@@ -1276,9 +1320,11 @@
     var f = document.querySelector('.floating-cta');
     var b = document.querySelector('.hero .btn-primary, .hero a[href*="wa.me"]');
     if (!f || !b || !('IntersectionObserver' in window)) return;
-    new IntersectionObserver(function (es) {
-      es.forEach(function (e) { f.classList.toggle('is-away', e.isIntersecting); });
-    }).observe(b);
+    var artigo = document.querySelector('.hd-layout'), larga = window.matchMedia('(min-width:1100px)'), noTopo = false, noArtigo = false;
+    function atualizar() { f.classList.toggle('is-away', noTopo || (noArtigo && larga.matches)); }
+    new IntersectionObserver(function (es) { noTopo = es[es.length - 1].isIntersecting; atualizar(); }).observe(b);
+    if (artigo) new IntersectionObserver(function (es) { noArtigo = es[es.length - 1].isIntersecting; atualizar(); }, { rootMargin: '0px 0px -60% 0px' }).observe(artigo);
+    if (larga.addEventListener) larga.addEventListener('change', atualizar);
   })();
 </script>
 <script src="/assets/componentes.js?v=4" defer></script>
