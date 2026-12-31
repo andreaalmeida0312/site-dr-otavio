@@ -63,7 +63,7 @@
 
 /* ===== Carrossel de avaliações ===== */
 .depo-car{position:relative;}
-.depo-track{display:flex; gap:18px; overflow-x:auto; scroll-snap-type:x mandatory; scroll-behavior:smooth; padding:4px 2px 10px; scrollbar-width:none; -webkit-overflow-scrolling:touch;}
+.depo-track{display:flex; gap:18px; overflow-x:auto; scroll-snap-type:x mandatory; padding:4px 2px 10px; scrollbar-width:none; -webkit-overflow-scrolling:touch;}
 .depo-track::-webkit-scrollbar{display:none;}
 .depo-c{flex:0 0 min(350px,86%); scroll-snap-align:start; background:var(--off-white); color:var(--ardosia); border-radius:14px; padding:20px 22px 18px; display:flex; flex-direction:column; gap:10px;}
 .depo-c-top{display:flex; align-items:center; gap:12px;}
