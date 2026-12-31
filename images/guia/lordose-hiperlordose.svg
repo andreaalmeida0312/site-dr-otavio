@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1200" height="700" fill="#fff"/>
+<text x="600" y="52" font-size="38" text-anchor="middle" font-weight="700" fill="#1b2a4e">Lordose: a curva natural da lombar</text>
+<g transform="translate(12,78)">
+<rect width="382.666666666667" height="546" rx="10" fill="#f7fafb" stroke="#d5e3e8"/>
+<rect width="382.666666666667" height="48" rx="10" fill="#d8ecf1"/>
+<text x="191.333333333333" y="33" font-size="23" text-anchor="middle" font-weight="700" fill="#1b2a4e">Lordose diminuída</text>
+<g transform="translate(192.994346400034,108) rotate(-2.8056306773232) scale(0.82)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-30 Q50,-30 48,-22 Q40,0 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<rect x="-38" y="-6.5" width="76" height="13" rx="6.5" transform="translate(194.400766359411,141) rotate(-2.37599912857134)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2"/>
+<g transform="translate(195.807186318788,174) rotate(-1.94636757981948) scale(0.82)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-30 Q50,-30 48,-22 Q40,0 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<rect x="-38" y="-6.5" width="76" height="13" rx="6.5" transform="translate(196.52787288081,207) rotate(-1.21791095745229)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2"/>
+<g transform="translate(197.248559442832,240) rotate(-0.489454335085106) scale(0.82)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-30 Q50,-30 48,-22 Q40,0 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<rect x="-38" y="-6.5" width="76" height="13" rx="6.5" transform="translate(197.062584988192,273) rotate(0.314317259970313)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2"/>
+<g transform="translate(196.876610533553,306) rotate(1.11808885502573) scale(0.82)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-30 Q50,-30 48,-22 Q40,0 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<rect x="-38" y="-6.5" width="76" height="13" rx="6.5" transform="translate(195.84098582904,339) rotate(1.74992419772469)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2"/>
+<g transform="translate(194.805361124528,372) rotate(2.38175954042364) scale(0.82)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-30 Q50,-30 48,-22 Q40,0 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<rect x="-37" y="-6.5" width="74" height="13" rx="6.5" transform="translate(191.805361124528,405) rotate(8.38175954042364)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2"/>
+<path transform="translate(184.805361124528,422) rotate(10.3817595404236)" fill="#ead9b5" stroke="#b89c6b" stroke-width="2" d="M-46,-6 L44,-6 Q50,4 38,16 L-2,66 Q-12,76 -28,66 L-58,22 Q-62,4 -46,-6 Z"/>
+<text x="191.333333333333" y="496" font-size="19" text-anchor="middle" font-weight="400" fill="#1b2a4e">A lombar fica mais reta</text>
+<text x="191.333333333333" y="522" font-size="19" text-anchor="middle" font-weight="400" fill="#1b2a4e">(retificação).</text>
+</g>
+<g transform="translate(408.666666666667,78)">
+<rect width="382.666666666667" height="546" rx="10" fill="#f7fafb" stroke="#d5e3e8"/>
+<rect width="382.666666666667" height="48" rx="10" fill="#d8ecf1"/>
+<text x="191.333333333333" y="33" font-size="23" text-anchor="middle" font-weight="700" fill="#1b2a4e">Lordose normal</text>
+<g transform="translate(186.067766844709,108) rotate(-20.5920928943848) scale(0.82)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-30 Q50,-30 48,-22 Q40,0 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<rect x="-38" y="-6.5" width="76" height="13" rx="6.5" transform="translate(196.850319866597,141) rotate(-17.5976671798135)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2"/>
+<g transform="translate(207.632872888486,174) rotate(-14.6032414652421) scale(0.82)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-30 Q50,-30 48,-22 Q40,0 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<rect x="-38" y="-6.5" width="76" height="13" rx="6.5" transform="translate(213.158136530655,207) rotate(-9.17523205614312)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2"/>
+<g transform="translate(218.683400172824,240) rotate(-3.74722264704409) scale(0.82)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-30 Q50,-30 48,-22 Q40,0 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<rect x="-38" y="-6.5" width="76" height="13" rx="6.5" transform="translate(217.257596020586,273) rotate(2.38137282024278)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2"/>
+<g transform="translate(215.831791868348,306) rotate(8.50996828752965) scale(0.82)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-30 Q50,-30 48,-22 Q40,0 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<rect x="-38" y="-6.5" width="76" height="13" rx="6.5" transform="translate(207.892002467086,339) rotate(13.0982976454742)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2"/>
+<g transform="translate(199.952213065825,372) rotate(17.6866270034188) scale(0.82)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-30 Q50,-30 48,-22 Q40,0 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<rect x="-37" y="-6.5" width="74" height="13" rx="6.5" transform="translate(196.952213065825,405) rotate(23.6866270034188)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2"/>
+<path transform="translate(189.952213065825,422) rotate(25.6866270034188)" fill="#ead9b5" stroke="#b89c6b" stroke-width="2" d="M-46,-6 L44,-6 Q50,4 38,16 L-2,66 Q-12,76 -28,66 L-58,22 Q-62,4 -46,-6 Z"/>
+<text x="191.333333333333" y="496" font-size="19" text-anchor="middle" font-weight="400" fill="#1b2a4e">Uma curva suave para a frente</text>
+<text x="191.333333333333" y="522" font-size="19" text-anchor="middle" font-weight="400" fill="#1b2a4e">é esperada e saudável.</text>
+</g>
+<g transform="translate(805.333333333333,78)">
+<rect width="382.666666666667" height="546" rx="10" fill="#f7fafb" stroke="#d5e3e8"/>
+<rect width="382.666666666667" height="48" rx="10" fill="#d8ecf1"/>
+<text x="191.333333333333" y="33" font-size="23" text-anchor="middle" font-weight="700" fill="#1b2a4e">Hiperlordose</text>
+<g transform="translate(175.909542400552,108) rotate(-38.1002321687651) scale(0.82)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-30 Q50,-30 48,-22 Q40,0 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<rect x="-38" y="-6.5" width="76" height="13" rx="6.5" transform="translate(198.41226175058,141) rotate(-33.3174088139823)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2"/>
+<g transform="translate(220.914981100607,174) rotate(-28.5345854591995) scale(0.82)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-30 Q50,-30 48,-22 Q40,0 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<rect x="-38" y="-6.5" width="76" height="13" rx="6.5" transform="translate(232.44596609296,207) rotate(-18.1589069189465)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2"/>
+<g transform="translate(243.976951085313,240) rotate(-7.78322837869354) scale(0.82)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-30 Q50,-30 48,-22 Q40,0 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<rect x="-38" y="-6.5" width="76" height="13" rx="6.5" transform="translate(241.001359811078,273) rotate(4.77936749652953)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2"/>
+<g transform="translate(238.025768536842,306) rotate(17.3419633717526) scale(0.82)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-30 Q50,-30 48,-22 Q40,0 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<rect x="-38" y="-6.5" width="76" height="13" rx="6.5" transform="translate(221.455773264644,339) rotate(25.4927871071961)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2"/>
+<g transform="translate(204.885777992445,372) rotate(33.6436108426397) scale(0.82)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-30 Q50,-30 48,-22 Q40,0 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<rect x="-37" y="-6.5" width="74" height="13" rx="6.5" transform="translate(201.885777992445,405) rotate(39.6436108426397)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2"/>
+<path transform="translate(194.885777992445,422) rotate(41.6436108426397)" fill="#ead9b5" stroke="#b89c6b" stroke-width="2" d="M-46,-6 L44,-6 Q50,4 38,16 L-2,66 Q-12,76 -28,66 L-58,22 Q-62,4 -46,-6 Z"/>
+<text x="191.333333333333" y="496" font-size="19" text-anchor="middle" font-weight="400" fill="#1b2a4e">A curva fica acentuada.</text>
+<text x="191.333333333333" y="522" font-size="19" text-anchor="middle" font-weight="400" fill="#1b2a4e">Nem sempre causa dor.</text>
+</g>
+<text x="600" y="658" font-size="23" text-anchor="middle" font-weight="700" fill="#1b2a4e">Ter mais ou menos curva nem sempre é doença. O exame físico faz a diferença.</text>
+<text x="600" y="688" font-size="17" text-anchor="middle" font-weight="400" fill="#5a6b7d">Ilustração educativa · anatomia simplificada</text>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1200" height="700" fill="#fff"/>
+<text x="600" y="52" font-size="38" text-anchor="middle" font-weight="700" fill="#1b2a4e">Ciática: a dor no caminho do nervo</text>
+<g transform="translate(12,78)">
+<rect width="581" height="546" rx="10" fill="#f7fafb" stroke="#d5e3e8"/>
+<rect width="581" height="48" rx="10" fill="#d8ecf1"/>
+<text x="290.5" y="33" font-size="23" text-anchor="middle" font-weight="700" fill="#1b2a4e">O caminho da dor</text>
+<g transform="translate(290.5,66)">
+<circle cx="0" cy="22" r="26" fill="#d9b9a0"/>
+<path fill="#b7cdd4" d="M-30,50 Q-78,60 -88,96 L-104,190 L-86,194 L-66,116 L-52,200 L52,200 L66,116 L86,194 L104,190 L88,96 Q78,60 30,50 Z"/>
+<path fill="#8b96a6" d="M-52,200 Q-66,238 -62,262 L-52,392 L-18,392 L-6,270 L6,270 L18,392 L52,392 L62,262 Q66,238 52,200 Z"/>
+<path d="M0,70 L0,205" fill="none" stroke="#7f98a3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<ellipse cx="30" cy="228" rx="24" ry="26" fill="#e0603f" opacity="0.6"/>
+</g>
+<path d="M290.5,248 C298.5,270 320.5,280 323.5,300 L326.5,370 L325.5,452" fill="none" stroke="#e0603f" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M290.5,248 C298.5,270 320.5,280 323.5,300 L326.5,370 L325.5,452" fill="none" stroke="#f0cf3f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="290.5" y="496" font-size="19" text-anchor="middle" font-weight="400" fill="#1b2a4e">Da nádega à perna e ao pé,</text>
+<text x="290.5" y="522" font-size="19" text-anchor="middle" font-weight="400" fill="#1b2a4e">em geral de um lado só.</text>
+</g>
+<g transform="translate(607,78)">
+<rect width="581" height="546" rx="10" fill="#f7fafb" stroke="#d5e3e8"/>
+<rect width="581" height="48" rx="10" fill="#d8ecf1"/>
+<text x="290.5" y="33" font-size="23" text-anchor="middle" font-weight="700" fill="#1b2a4e">Causas frequentes na coluna</text>
+<g transform="translate(210.5,112) rotate(0) scale(0.62)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-30 Q50,-30 48,-22 Q40,0 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<rect x="-29" y="-7" width="58" height="14" rx="7" transform="translate(210.5,139) rotate(0)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2"/>
+<g transform="translate(210.5,166) rotate(0) scale(0.62)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-30 Q50,-30 48,-22 Q40,0 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<ellipse cx="176.5" cy="140" rx="15" ry="9" fill="#e0603f" opacity="1"/>
+<path d="M166.5,86 C170.5,126 180.5,146 194.5,184" fill="none" stroke="#f0cf3f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="350.5" y="144" font-size="19" text-anchor="middle" font-weight="600" fill="#1b2a4e">Hérnia de disco</text>
+<g transform="translate(210.5,230) rotate(0) scale(0.62)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-30 Q50,-30 48,-22 Q40,0 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<rect x="-29" y="-7" width="58" height="14" rx="7" transform="translate(210.5,257) rotate(0)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2"/>
+<g transform="translate(210.5,284) rotate(0) scale(0.62)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-30 Q50,-30 48,-22 Q40,0 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<ellipse cx="168.5" cy="258" rx="13" ry="26" fill="#b89c6b" opacity="1"/>
+<path d="M166.5,204 C170.5,244 180.5,264 194.5,302" fill="none" stroke="#f0cf3f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="350.5" y="262" font-size="19" text-anchor="middle" font-weight="600" fill="#1b2a4e">Estenose do canal</text>
+<g transform="translate(240.5,348) rotate(0) scale(0.62)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-30 Q50,-30 48,-22 Q40,0 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<rect x="-29" y="-7" width="58" height="14" rx="7" transform="translate(225.5,375) rotate(0)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2"/>
+<g transform="translate(210.5,402) rotate(0) scale(0.62)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-30 Q50,-30 48,-22 Q40,0 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<path d="M166.5,322 C170.5,362 180.5,382 194.5,420" fill="none" stroke="#f0cf3f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360.5" y="380" font-size="19" text-anchor="middle" font-weight="600" fill="#1b2a4e">Espondilolistese</text>
+<text x="290.5" y="496" font-size="19" text-anchor="middle" font-weight="400" fill="#1b2a4e">Algo aperta ou irrita a raiz</text>
+<text x="290.5" y="522" font-size="19" text-anchor="middle" font-weight="400" fill="#1b2a4e">de um nervo lombar.</text>
+</g>
+<text x="600" y="658" font-size="23" text-anchor="middle" font-weight="700" fill="#1b2a4e">Ciática é um sintoma. O tratamento depende da causa.</text>
+<text x="600" y="688" font-size="17" text-anchor="middle" font-weight="400" fill="#5a6b7d">Ilustração educativa · anatomia simplificada</text>
+</svg>

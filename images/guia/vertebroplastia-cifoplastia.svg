@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1200" height="700" fill="#fff"/>
+<text x="600" y="52" font-size="38" text-anchor="middle" font-weight="700" fill="#1b2a4e">Vertebroplastia e cifoplastia</text>
+<g transform="translate(12,78)">
+<rect width="382.666666666667" height="546" rx="10" fill="#f7fafb" stroke="#d5e3e8"/>
+<rect width="382.666666666667" height="48" rx="10" fill="#d8ecf1"/>
+<text x="191.333333333333" y="33" font-size="23" text-anchor="middle" font-weight="700" fill="#1b2a4e">Vértebra fraturada</text>
+<g transform="translate(211.333333333333,230) rotate(0) scale(1.7)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-3 Q50,-3 48,5 Q40,13.5 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<ellipse cx="253.333333333333" cy="230" rx="34" ry="40" fill="#e0603f" opacity="0.4"/>
+<path d="M257.333333333333,244 L271.333333333333,370" fill="none" stroke="#1b2a4e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="257.333333333333" cy="244" r="5" fill="#1b2a4e"/>
+<text x="271.333333333333" y="392" font-size="18" text-anchor="middle" font-weight="600" fill="#1b2a4e">Fratura</text>
+<text x="191.333333333333" y="496" font-size="19" text-anchor="middle" font-weight="400" fill="#1b2a4e">A vértebra cedeu</text>
+<text x="191.333333333333" y="522" font-size="19" text-anchor="middle" font-weight="400" fill="#1b2a4e">e achatou na frente.</text>
+</g>
+<g transform="translate(408.666666666667,78)">
+<rect width="382.666666666667" height="546" rx="10" fill="#f7fafb" stroke="#d5e3e8"/>
+<rect width="382.666666666667" height="48" rx="10" fill="#d8ecf1"/>
+<text x="191.333333333333" y="33" font-size="23" text-anchor="middle" font-weight="700" fill="#1b2a4e">Vertebroplastia</text>
+<g transform="translate(211.333333333333,230) rotate(0) scale(1.7)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-3 Q50,-3 48,5 Q40,13.5 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<path fill="#9aa3ad" stroke="#6b737d" stroke-width="2" d="M195.333333333333,218 Q225.333333333333,198 245.333333333333,222 Q271.333333333333,240 241.333333333333,256 Q221.333333333333,274 197.333333333333,258 Q177.333333333333,240 195.333333333333,218 Z"/>
+<path d="M26.3333333333333,174 L113.333333333333,218 L197.333333333333,234" fill="none" stroke="#5f7288" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13.3333333333333,186 L35.3333333333333,156" fill="none" stroke="#5f7288" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M71.3333333333333,196 L99.3333333333333,130" fill="none" stroke="#1b2a4e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="71.3333333333333" cy="196" r="5" fill="#1b2a4e"/>
+<text x="99.3333333333333" y="122" font-size="18" text-anchor="middle" font-weight="600" fill="#1b2a4e">Agulha</text>
+<path d="M225.333333333333,250 L257.333333333333,370" fill="none" stroke="#1b2a4e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="225.333333333333" cy="250" r="5" fill="#1b2a4e"/>
+<text x="257.333333333333" y="392" font-size="18" text-anchor="middle" font-weight="600" fill="#1b2a4e">Cimento</text>
+<text x="191.333333333333" y="496" font-size="19" text-anchor="middle" font-weight="400" fill="#1b2a4e">Por uma agulha, o cimento ósseo</text>
+<text x="191.333333333333" y="522" font-size="19" text-anchor="middle" font-weight="400" fill="#1b2a4e">é injetado na vértebra.</text>
+</g>
+<g transform="translate(805.333333333333,78)">
+<rect width="382.666666666667" height="546" rx="10" fill="#f7fafb" stroke="#d5e3e8"/>
+<rect width="382.666666666667" height="48" rx="10" fill="#d8ecf1"/>
+<text x="191.333333333333" y="33" font-size="23" text-anchor="middle" font-weight="700" fill="#1b2a4e">Cifoplastia</text>
+<g transform="translate(211.333333333333,180) rotate(0) scale(1.7)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-15 Q50,-15 48,-7 Q40,7.5 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<ellipse cx="225.333333333333" cy="182" rx="34" ry="24" fill="#bfe0f2" stroke="#2f7fb0" stroke-width="3"/>
+<path d="M26.3333333333333,124 L113.333333333333,168 L197.333333333333,184" fill="none" stroke="#5f7288" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13.3333333333333,136 L35.3333333333333,106" fill="none" stroke="#5f7288" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M243.333333333333,166 L287.333333333333,120" fill="none" stroke="#1b2a4e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="243.333333333333" cy="166" r="5" fill="#1b2a4e"/>
+<text x="287.333333333333" y="112" font-size="18" text-anchor="middle" font-weight="600" fill="#1b2a4e">Balão</text>
+<text x="191.333333333333" y="290" font-size="17" text-anchor="middle" font-weight="400" fill="#5a6b7d">depois entra o cimento</text>
+<g transform="translate(211.333333333333,370) rotate(0) scale(1.7)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-15 Q50,-15 48,-7 Q40,7.5 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<path fill="#9aa3ad" stroke="#6b737d" stroke-width="2" d="M195.333333333333,358 Q225.333333333333,338 245.333333333333,362 Q271.333333333333,380 241.333333333333,396 Q221.333333333333,414 197.333333333333,398 Q177.333333333333,380 195.333333333333,358 Z"/>
+<text x="191.333333333333" y="496" font-size="19" text-anchor="middle" font-weight="400" fill="#1b2a4e">Antes, um balão abre espaço</text>
+<text x="191.333333333333" y="522" font-size="19" text-anchor="middle" font-weight="400" fill="#1b2a4e">(e pode recuperar altura).</text>
+</g>
+<text x="600" y="658" font-size="23" text-anchor="middle" font-weight="700" fill="#1b2a4e">Indicadas em casos selecionados, quando a dor da fratura não cede.</text>
+<text x="600" y="688" font-size="17" text-anchor="middle" font-weight="400" fill="#5a6b7d">Ilustração educativa · anatomia simplificada</text>
+</svg>

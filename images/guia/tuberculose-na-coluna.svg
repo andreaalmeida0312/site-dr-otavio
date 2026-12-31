@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1200" height="700" fill="#fff"/>
+<text x="600" y="52" font-size="38" text-anchor="middle" font-weight="700" fill="#1b2a4e">Tuberculose na coluna</text>
+<g transform="translate(12,78)">
+<rect width="382.666666666667" height="546" rx="10" fill="#f7fafb" stroke="#d5e3e8"/>
+<rect width="382.666666666667" height="48" rx="10" fill="#d8ecf1"/>
+<text x="191.333333333333" y="33" font-size="23" text-anchor="middle" font-weight="700" fill="#1b2a4e">Como chega à coluna</text>
+<g fill="#e9a9a0" stroke="#b56a60" stroke-width="2.5"><path d="M177.333333333333,130 Q99.3333333333333,150 101.333333333333,262 Q135.333333333333,238 177.333333333333,252 Z"/><path d="M205.333333333333,130 Q283.333333333333,150 281.333333333333,262 Q247.333333333333,238 205.333333333333,252 Z"/></g>
+<path d="M191.333333333333,100 L191.333333333333,150 M191.333333333333,150 L157.333333333333,186 M191.333333333333,150 L225.333333333333,186" fill="none" stroke="#8aa2b8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M237.333333333333,224 C271.333333333333,300 231.333333333333,340 199.333333333333,366" fill="none" stroke="#e0603f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 9"/>
+<g transform="translate(191.333333333333,372) rotate(0) scale(0.8)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-30 Q50,-30 48,-22 Q40,0 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<rect x="-36" y="-6" width="72" height="12" rx="6" transform="translate(191.333333333333,404) rotate(0)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2"/>
+<g transform="translate(191.333333333333,436) rotate(0) scale(0.8)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-30 Q50,-30 48,-22 Q40,0 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<text x="191.333333333333" y="496" font-size="19" text-anchor="middle" font-weight="400" fill="#1b2a4e">A bactéria costuma vir do pulmão,</text>
+<text x="191.333333333333" y="522" font-size="19" text-anchor="middle" font-weight="400" fill="#1b2a4e">levada pelo sangue.</text>
+</g>
+<g transform="translate(408.666666666667,78)">
+<rect width="382.666666666667" height="546" rx="10" fill="#f7fafb" stroke="#d5e3e8"/>
+<rect width="382.666666666667" height="48" rx="10" fill="#d8ecf1"/>
+<text x="191.333333333333" y="33" font-size="23" text-anchor="middle" font-weight="700" fill="#1b2a4e">No início</text>
+<g transform="translate(191.333333333333,140) rotate(0) scale(1.05)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-30 Q50,-30 48,-22 Q40,0 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<rect x="-50" y="-9" width="100" height="18" rx="9" transform="translate(191.333333333333,182) rotate(0)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2"/>
+<g transform="translate(191.333333333333,224) rotate(0) scale(1.05)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-30 Q50,-30 48,-22 Q40,0 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<rect x="-50" y="-8" width="100" height="16" rx="8" transform="translate(191.333333333333,266) rotate(0)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2"/>
+<g transform="translate(191.333333333333,308) rotate(0) scale(1.05)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-30 Q50,-30 48,-22 Q40,0 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<ellipse cx="221.333333333333" cy="246" rx="30" ry="30" fill="#e0603f" opacity="0.55"/>
+<ellipse cx="221.333333333333" cy="288" rx="26" ry="22" fill="#e0603f" opacity="0.45"/>
+<text x="191.333333333333" y="496" font-size="19" text-anchor="middle" font-weight="400" fill="#1b2a4e">Dor que piora aos poucos,</text>
+<text x="191.333333333333" y="522" font-size="19" text-anchor="middle" font-weight="400" fill="#1b2a4e">por semanas ou meses.</text>
+</g>
+<g transform="translate(805.333333333333,78)">
+<rect width="382.666666666667" height="546" rx="10" fill="#f7fafb" stroke="#d5e3e8"/>
+<rect width="382.666666666667" height="48" rx="10" fill="#d8ecf1"/>
+<text x="191.333333333333" y="33" font-size="23" text-anchor="middle" font-weight="700" fill="#1b2a4e">Avançada</text>
+<g transform="translate(205.333333333333,134) rotate(16) scale(1.05)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-30 Q50,-30 48,-22 Q40,0 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<rect x="-47" y="-7" width="94" height="14" rx="7" transform="translate(197.333333333333,178) rotate(22)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2"/>
+<g transform="translate(189.333333333333,220) rotate(24) scale(1.05)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,3 Q50,3 48,11 Q40,16.5 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<g transform="translate(187.333333333333,270) rotate(-20) scale(1.05)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,3 Q50,3 48,11 Q40,16.5 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<rect x="-47" y="-7" width="94" height="14" rx="7" transform="translate(197.333333333333,314) rotate(-18)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2"/>
+<g transform="translate(207.333333333333,356) rotate(-10) scale(1.05)" stroke="#b89c6b" stroke-width="2" stroke-linejoin="round">
+<path fill="#ead9b5" d="M-50,-16 L-70,-20 L-76,-34 L-86,-30 L-82,-8 L-118,8 Q-128,18 -114,20 L-70,8 L-50,6 Z"/>
+<ellipse cx="-70" cy="-6" rx="11" ry="15" fill="#ead9b5"/>
+<path fill="#ead9b5" d="M-48,-28 Q-52,-30 -40,-30 L40,-30 Q50,-30 48,-22 Q40,0 48,22 Q50,30 40,30 L-40,30 Q-50,30 -48,22 Q-42,0 -48,-22 Z"/>
+</g>
+<ellipse cx="237.333333333333" cy="248" rx="30" ry="48" fill="#c9d160" opacity="0.85"/>
+<path d="M125.333333333333,118 Q81.3333333333333,246 135.333333333333,378" fill="none" stroke="#f0cf3f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M249.333333333333,274 L291.333333333333,408" fill="none" stroke="#1b2a4e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="249.333333333333" cy="274" r="5" fill="#1b2a4e"/>
+<text x="291.333333333333" y="430" font-size="18" text-anchor="middle" font-weight="600" fill="#1b2a4e">Abscesso</text>
+<text x="191.333333333333" y="496" font-size="19" text-anchor="middle" font-weight="400" fill="#1b2a4e">Vértebras colapsam, formam</text>
+<text x="191.333333333333" y="522" font-size="19" text-anchor="middle" font-weight="400" fill="#1b2a4e">uma corcunda e há abscesso.</text>
+</g>
+<text x="600" y="658" font-size="23" text-anchor="middle" font-weight="700" fill="#1b2a4e">Tem tratamento com remédios, que dura meses. Alguns casos também precisam de cirurgia.</text>
+<text x="600" y="688" font-size="17" text-anchor="middle" font-weight="400" fill="#5a6b7d">Ilustração educativa · anatomia simplificada</text>
+</svg>

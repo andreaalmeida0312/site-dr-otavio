@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1200" height="700" fill="#fff"/>
+<text x="600" y="52" font-size="38" text-anchor="middle" font-weight="700" fill="#1b2a4e">Escoliose degenerativa (do adulto)</text>
+<g transform="translate(12,78)">
+<rect width="382.666666666667" height="546" rx="10" fill="#f7fafb" stroke="#d5e3e8"/>
+<rect width="382.666666666667" height="48" rx="10" fill="#d8ecf1"/>
+<text x="191.333333333333" y="33" font-size="23" text-anchor="middle" font-weight="700" fill="#1b2a4e">Coluna alinhada</text>
+<g transform="translate(191.333333333333,108) rotate(0)" fill="#ead9b5" stroke="#b89c6b" stroke-width="2"><rect x="-92" y="-8" width="52" height="14" rx="7"/><rect x="40" y="-8" width="52" height="14" rx="7"/><path d="M-52,-24 Q0,-18 52,-24 Q44,0 52,24 Q0,18 -52,24 Q-44,0 -52,-24 Z"/></g>
+<path transform="translate(191.333333333333,142) rotate(0)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2" d="M-52,-9 L52,-9 Q60,0 52,9 L-52,9 Q-60,0 -52,-9 Z"/>
+<g transform="translate(191.333333333333,176) rotate(0)" fill="#ead9b5" stroke="#b89c6b" stroke-width="2"><rect x="-92" y="-8" width="52" height="14" rx="7"/><rect x="40" y="-8" width="52" height="14" rx="7"/><path d="M-52,-24 Q0,-18 52,-24 Q44,0 52,24 Q0,18 -52,24 Q-44,0 -52,-24 Z"/></g>
+<path transform="translate(191.333333333333,210) rotate(0)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2" d="M-52,-9 L52,-9 Q60,0 52,9 L-52,9 Q-60,0 -52,-9 Z"/>
+<g transform="translate(191.333333333333,244) rotate(0)" fill="#ead9b5" stroke="#b89c6b" stroke-width="2"><rect x="-92" y="-8" width="52" height="14" rx="7"/><rect x="40" y="-8" width="52" height="14" rx="7"/><path d="M-52,-24 Q0,-18 52,-24 Q44,0 52,24 Q0,18 -52,24 Q-44,0 -52,-24 Z"/></g>
+<path transform="translate(191.333333333333,278) rotate(0)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2" d="M-52,-9 L52,-9 Q60,0 52,9 L-52,9 Q-60,0 -52,-9 Z"/>
+<g transform="translate(191.333333333333,312) rotate(0)" fill="#ead9b5" stroke="#b89c6b" stroke-width="2"><rect x="-92" y="-8" width="52" height="14" rx="7"/><rect x="40" y="-8" width="52" height="14" rx="7"/><path d="M-52,-24 Q0,-18 52,-24 Q44,0 52,24 Q0,18 -52,24 Q-44,0 -52,-24 Z"/></g>
+<path transform="translate(191.333333333333,346) rotate(0)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2" d="M-52,-9 L52,-9 Q60,0 52,9 L-52,9 Q-60,0 -52,-9 Z"/>
+<g transform="translate(191.333333333333,380) rotate(0)" fill="#ead9b5" stroke="#b89c6b" stroke-width="2"><rect x="-92" y="-8" width="52" height="14" rx="7"/><rect x="40" y="-8" width="52" height="14" rx="7"/><path d="M-52,-24 Q0,-18 52,-24 Q44,0 52,24 Q0,18 -52,24 Q-44,0 -52,-24 Z"/></g>
+<text x="191.333333333333" y="496" font-size="19" text-anchor="middle" font-weight="400" fill="#1b2a4e">Visão de frente: discos</text>
+<text x="191.333333333333" y="522" font-size="19" text-anchor="middle" font-weight="400" fill="#1b2a4e">com a mesma altura dos dois lados.</text>
+</g>
+<g transform="translate(408.666666666667,78)">
+<rect width="382.666666666667" height="546" rx="10" fill="#f7fafb" stroke="#d5e3e8"/>
+<rect width="382.666666666667" height="48" rx="10" fill="#d8ecf1"/>
+<text x="191.333333333333" y="33" font-size="23" text-anchor="middle" font-weight="700" fill="#1b2a4e">Com desgaste desigual</text>
+<g transform="translate(177.333333333333,108) rotate(14)" fill="#ead9b5" stroke="#b89c6b" stroke-width="2"><rect x="-92" y="-8" width="52" height="14" rx="7"/><rect x="40" y="-8" width="52" height="14" rx="7"/><path d="M-52,-24 Q0,-18 52,-24 Q44,0 52,24 Q0,18 -52,24 Q-44,0 -52,-24 Z"/></g>
+<path transform="translate(189.333333333333,142) rotate(13)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2" d="M-52,-10.5 L52,-3.5 Q60,0 52,3.5 L-52,10.5 Q-60,0 -52,-10.5 Z"/>
+<g transform="translate(201.333333333333,176) rotate(12)" fill="#ead9b5" stroke="#b89c6b" stroke-width="2"><rect x="-92" y="-8" width="52" height="14" rx="7"/><rect x="40" y="-8" width="52" height="14" rx="7"/><path d="M-52,-24 Q0,-18 52,-24 Q44,0 52,24 Q0,18 -52,24 Q-44,0 -52,-24 Z"/></g>
+<path transform="translate(211.333333333333,210) rotate(6)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2" d="M-52,-10.5 L52,-3.5 Q60,0 52,3.5 L-52,10.5 Q-60,0 -52,-10.5 Z"/>
+<g transform="translate(221.333333333333,244) rotate(0)" fill="#ead9b5" stroke="#b89c6b" stroke-width="2"><rect x="-92" y="-8" width="52" height="14" rx="7"/><rect x="40" y="-8" width="52" height="14" rx="7"/><path d="M-52,-24 Q0,-18 52,-24 Q44,0 52,24 Q0,18 -52,24 Q-44,0 -52,-24 Z"/></g>
+<path transform="translate(214.333333333333,278) rotate(-6.5)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2" d="M-52,-3.5 L52,-10.5 Q60,0 52,10.5 L-52,3.5 Q-60,0 -52,-3.5 Z"/>
+<g transform="translate(207.333333333333,312) rotate(-13)" fill="#ead9b5" stroke="#b89c6b" stroke-width="2"><rect x="-92" y="-8" width="52" height="14" rx="7"/><rect x="40" y="-8" width="52" height="14" rx="7"/><path d="M-52,-24 Q0,-18 52,-24 Q44,0 52,24 Q0,18 -52,24 Q-44,0 -52,-24 Z"/></g>
+<path transform="translate(192.333333333333,346) rotate(-14)" fill="#b9c3d6" stroke="#7d89a3" stroke-width="2" d="M-52,-3.5 L52,-10.5 Q60,0 52,10.5 L-52,3.5 Q-60,0 -52,-3.5 Z"/>
+<g transform="translate(177.333333333333,380) rotate(-15)" fill="#ead9b5" stroke="#b89c6b" stroke-width="2"><rect x="-92" y="-8" width="52" height="14" rx="7"/><rect x="40" y="-8" width="52" height="14" rx="7"/><path d="M-52,-24 Q0,-18 52,-24 Q44,0 52,24 Q0,18 -52,24 Q-44,0 -52,-24 Z"/></g>
+<text x="191.333333333333" y="496" font-size="19" text-anchor="middle" font-weight="400" fill="#1b2a4e">Os discos gastam mais de um lado</text>
+<text x="191.333333333333" y="522" font-size="19" text-anchor="middle" font-weight="400" fill="#1b2a4e">e a lombar se inclina.</text>
+</g>
+<g transform="translate(805.333333333333,78)">
+<rect width="382.666666666667" height="546" rx="10" fill="#f7fafb" stroke="#d5e3e8"/>
+<rect width="382.666666666667" height="48" rx="10" fill="#d8ecf1"/>
+<text x="191.333333333333" y="33" font-size="23" text-anchor="middle" font-weight="700" fill="#1b2a4e">O que pode causar</text>
+<g transform="translate(191.333333333333,66)">
+<circle cx="0" cy="22" r="26" fill="#d9b9a0"/>
+<path fill="#b7cdd4" d="M-30,50 Q-78,60 -88,96 L-104,190 L-86,194 L-66,116 L-52,200 L52,200 L66,116 L86,194 L104,190 L88,96 Q78,60 30,50 Z"/>
+<path fill="#8b96a6" d="M-52,200 Q-66,238 -62,262 L-52,392 L-18,392 L-6,270 L6,270 L18,392 L52,392 L62,262 Q66,238 52,200 Z"/>
+<path d="M0,70 L0,205" fill="none" stroke="#7f98a3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<ellipse cx="0" cy="185" rx="52" ry="28" fill="#e0603f" opacity="0.6"/>
+<ellipse cx="34" cy="260" rx="18" ry="44" fill="#e0603f" opacity="0.6"/>
+</g>
+<text x="191.333333333333" y="496" font-size="19" text-anchor="middle" font-weight="400" fill="#1b2a4e">Dor lombar e, se apertar um nervo,</text>
+<text x="191.333333333333" y="522" font-size="19" text-anchor="middle" font-weight="400" fill="#1b2a4e">dor ou peso nas pernas.</text>
+</g>
+<text x="600" y="658" font-size="23" text-anchor="middle" font-weight="700" fill="#1b2a4e">Surge na vida adulta, em geral depois dos 50 anos.</text>
+<text x="600" y="688" font-size="17" text-anchor="middle" font-weight="400" fill="#5a6b7d">Ilustração educativa · anatomia simplificada</text>
+</svg>

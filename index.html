@@ -172,6 +172,7 @@
     opacity:0; visibility:hidden; transform:translateY(6px); pointer-events:none;
     transition:opacity .18s ease, transform .18s ease, visibility .18s;
   }
+  .nav-dropdown-panel-inner.duas{display:grid; grid-template-columns:1fr 1fr; grid-template-rows:repeat(9,auto); grid-auto-flow:column; column-gap:8px;}
   .nav-dropdown-panel-inner{
     background:var(--branco); border:1px solid var(--areia); border-radius:var(--radius);
     box-shadow:0 16px 32px -12px rgba(36,59,74,.18);
@@ -246,7 +247,7 @@
     display:flex; flex-direction:column; align-items:center; gap:16px;
     max-height:0; overflow:hidden; transition:max-height .25s ease, margin-top .25s ease; margin-top:0;
   }
-  .mobile-dropdown.open .mobile-dropdown-panel{max-height:720px; margin-top:18px;}
+  .mobile-dropdown.open .mobile-dropdown-panel{max-height:1500px; margin-top:18px;}
   .mobile-dropdown-panel a{font-family:'Inter',sans-serif; font-size:1.05rem; font-weight:500; color:var(--aco);}
 
   /* ---------- vertebral signature nav (desktop only) ---------- */
@@ -792,17 +793,25 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
       </button>
       <div class="nav-dropdown-panel">
-        <div class="nav-dropdown-panel-inner">
-          <a href="/escoliose/">Escoliose</a>
+        <div class="nav-dropdown-panel-inner duas">
+          <a href="/artrose-na-coluna/">Artrose na coluna</a>
+          <a href="/ciatica/">Ciática</a>
           <a href="/cifose/">Cifose</a>
-          <a href="/hernia-de-disco/">Hérnia de disco</a>
+          <a href="/doenca-discal-degenerativa/">Doença discal degenerativa</a>
           <a href="/dor-cervical/">Dor cervical</a>
           <a href="/dor-lombar/">Dor lombar</a>
-          <a href="/estenose-do-canal/">Estenose do canal</a>
-          <a href="/doenca-discal-degenerativa/">Doença discal degenerativa</a>
-          <a href="/sindrome-facetaria-lombar/">Síndrome facetária lombar</a>
+          <a href="/dor-sacroiliaca/">Dor sacroilíaca</a>
+          <a href="/escoliose/">Escoliose</a>
+          <a href="/escoliose-degenerativa/">Escoliose degenerativa</a>
           <a href="/espondilolistese/">Espondilolistese</a>
+          <a href="/estenose-do-canal/">Estenose do canal</a>
           <a href="/fratura-processo-transverso/">Fratura do processo transverso</a>
+          <a href="/fratura-por-osteoporose/">Fratura por osteoporose</a>
+          <a href="/hernia-de-disco/">Hérnia de disco</a>
+          <a href="/infeccao-na-coluna/">Infecção na coluna</a>
+          <a href="/lordose/">Lordose e hiperlordose</a>
+          <a href="/sindrome-facetaria-lombar/">Síndrome facetária lombar</a>
+          <a href="/tuberculose-na-coluna/">Tuberculose na coluna</a>
         </div>
       </div>
     </div>
@@ -813,8 +822,10 @@
       </button>
       <div class="nav-dropdown-panel">
         <div class="nav-dropdown-panel-inner">
-          <a href="/infiltracao-na-coluna/">Infiltração na coluna</a>
+          <a href="/artrodese-da-coluna/">Artrodese lombar e cervical</a>
           <a href="/coletes-para-coluna/">Coletes para coluna</a>
+          <a href="/infiltracao-na-coluna/">Infiltração na coluna</a>
+          <a href="/vertebroplastia-e-cifoplastia/">Vertebroplastia e cifoplastia</a>
           <a href="/tratamentos/"><strong>Ver todos os tratamentos</strong></a>
         </div>
       </div>
@@ -857,8 +868,10 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
     </button>
     <div class="mobile-dropdown-panel">
-      <a href="/infiltracao-na-coluna/">Infiltração na coluna</a>
+      <a href="/artrodese-da-coluna/">Artrodese lombar e cervical</a>
       <a href="/coletes-para-coluna/">Coletes para coluna</a>
+      <a href="/infiltracao-na-coluna/">Infiltração na coluna</a>
+      <a href="/vertebroplastia-e-cifoplastia/">Vertebroplastia e cifoplastia</a>
       <a href="/tratamentos/"><strong>Ver todos os tratamentos</strong></a>
     </div>
   </div>
@@ -868,16 +881,24 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
     </button>
     <div class="mobile-dropdown-panel">
-      <a href="/escoliose/">Escoliose</a>
+      <a href="/artrose-na-coluna/">Artrose na coluna</a>
+      <a href="/ciatica/">Ciática</a>
       <a href="/cifose/">Cifose</a>
-      <a href="/hernia-de-disco/">Hérnia de disco</a>
+      <a href="/doenca-discal-degenerativa/">Doença discal degenerativa</a>
       <a href="/dor-cervical/">Dor cervical</a>
       <a href="/dor-lombar/">Dor lombar</a>
-      <a href="/estenose-do-canal/">Estenose do canal</a>
-      <a href="/doenca-discal-degenerativa/">Doença discal degenerativa</a>
-          <a href="/sindrome-facetaria-lombar/">Síndrome facetária lombar</a>
+      <a href="/dor-sacroiliaca/">Dor sacroilíaca</a>
+      <a href="/escoliose/">Escoliose</a>
+      <a href="/escoliose-degenerativa/">Escoliose degenerativa</a>
           <a href="/espondilolistese/">Espondilolistese</a>
+      <a href="/estenose-do-canal/">Estenose do canal</a>
       <a href="/fratura-processo-transverso/">Fratura do processo transverso</a>
+      <a href="/fratura-por-osteoporose/">Fratura por osteoporose</a>
+      <a href="/hernia-de-disco/">Hérnia de disco</a>
+      <a href="/infeccao-na-coluna/">Infecção na coluna</a>
+      <a href="/lordose/">Lordose e hiperlordose</a>
+          <a href="/sindrome-facetaria-lombar/">Síndrome facetária lombar</a>
+      <a href="/tuberculose-na-coluna/">Tuberculose na coluna</a>
     </div>
   </div>
   <a class="header-cta" href="https://wa.me/5531986535956?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Ot%C3%A1vio%20Vit%C3%B3rio." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
@@ -1277,9 +1298,22 @@
         <a class="tag-pill tag-link" href="/espondilolistese/">Espondilólise</a>
         <a class="tag-pill tag-link" href="/doenca-discal-degenerativa/">Discopatia degenerativa da coluna</a>
         <a class="tag-pill tag-link" href="/sindrome-facetaria-lombar/">Dor facetária</a>
+        <a class="tag-pill tag-link" href="/ciatica/">Ciatalgia</a>
+        <a class="tag-pill tag-link" href="/ciatica/">Lombociatalgia</a>
+        <a class="tag-pill tag-link" href="/ciatica/">Neuropatia Ciática</a>
+        <a class="tag-pill tag-link" href="/artrose-na-coluna/">Artrose</a>
+        <a class="tag-pill tag-link" href="/lordose/">Lordose</a>
+        <a class="tag-pill tag-link" href="/artrodese-da-coluna/">Artrodese Lombar</a>
+        <a class="tag-pill tag-link" href="/artrodese-da-coluna/">Artrodese Cervical</a>
+        <a class="tag-pill tag-link" href="/dor-sacroiliaca/">Dor Sacroilíaca</a>
+        <a class="tag-pill tag-link" href="/dor-sacroiliaca/">Sacroiliíte</a>
+        <a class="tag-pill tag-link" href="/escoliose-degenerativa/">Escoliose Degenerativa</a>
+        <a class="tag-pill tag-link" href="/fratura-por-osteoporose/">Fratura por osteoporose</a>
+        <a class="tag-pill tag-link" href="/infeccao-na-coluna/">Discite</a>
+        <a class="tag-pill tag-link" href="/tuberculose-na-coluna/">Tuberculose Vertebral</a>
+        <a class="tag-pill tag-link" href="/dor-lombar/">Dor nas costas</a>
+        <a class="tag-pill tag-link" href="/dor-lombar/">Dor na coluna</a>
         <span class="tag-pill">Anormalidades Musculosqueléticas</span>
-        <span class="tag-pill">Artrodese Cervical</span>
-        <span class="tag-pill">Artrose</span>
         <span class="tag-pill">Bursite</span>
         <span class="tag-pill">Cervicoartrosis: osteoartrite da coluna cervical</span>
         <span class="tag-pill">Cistos De Tarlov</span>
@@ -1293,23 +1327,19 @@
         <span class="tag-pill">Cordoma</span>
         <span class="tag-pill">Curvaturas Da Coluna Vertebral</span>
         <span class="tag-pill">Deformidade infantil</span>
-        <span class="tag-pill">Discite</span>
         <span class="tag-pill">Doença De Scheuermann</span>
         <span class="tag-pill">Doenças Da Coluna Vertebral</span>
         <span class="tag-pill">Doenças Musculosqueléticas</span>
         <span class="tag-pill">Doenças Neuromusculares</span>
         <span class="tag-pill">Doenças Ósseas</span>
-        <span class="tag-pill">Dor nas costas</span>
         <span class="tag-pill">Dor No Flanco</span>
         <span class="tag-pill">Espinha Bífida Cística</span>
         <span class="tag-pill">Espinha Bífida Oculta</span>
         <span class="tag-pill">Fraturas Da Coluna Vertebral</span>
         <span class="tag-pill">Hematoma Epidural Espinal</span>
-        <span class="tag-pill">Lordose</span>
         <span class="tag-pill">Luxação Congênita De Quadril</span>
         <span class="tag-pill">Luxações</span>
         <span class="tag-pill">Mau Alinhamento Ósseo</span>
-        <span class="tag-pill">Neuropatia Ciática</span>
         <span class="tag-pill">Ossificação Do Ligamento Longitudinal Posterior</span>
         <span class="tag-pill">Osteoblastoma</span>
         <span class="tag-pill">Osteocondroma</span>
@@ -1320,7 +1350,6 @@
         <span class="tag-pill">Paraparesia</span>
         <span class="tag-pill">Paraparesia Espástica</span>
         <span class="tag-pill">Radiculopatia</span>
-        <span class="tag-pill">Sacroiliíte</span>
         <span class="tag-pill">Sarcoma</span>
         <span class="tag-pill">Sarcoma De Ewing</span>
         <span class="tag-pill">Síndrome De Brown-Séquard</span>
@@ -1333,9 +1362,6 @@
         <span class="tag-pill">Mialgias</span>
         <span class="tag-pill">Dor no quadril</span>
         <span class="tag-pill">Lesões ortopédicas</span>
-        <span class="tag-pill">Dor na coluna</span>
-        <span class="tag-pill">Fratura por osteoporose</span>
-        <span class="tag-pill">Dor Sacroilíaca</span>
         <span class="tag-pill">Estenose foraminal lombar</span>
         <span class="tag-pill">Protusão Discal</span>
         <span class="tag-pill">Extrusão discal</span>
@@ -1349,16 +1375,11 @@
         <span class="tag-pill">Tetraparesia</span>
         <span class="tag-pill">Déficit de Força</span>
         <span class="tag-pill">Cifose Congênita</span>
-        <span class="tag-pill">Artrodese Lombar</span>
-        <span class="tag-pill">Escoliose Degenerativa</span>
-        <span class="tag-pill">Tuberculose Vertebral</span>
         <span class="tag-pill">Espondiloptose</span>
         <span class="tag-pill">Infiltrações</span>
         <span class="tag-pill">Dor crônica</span>
         <span class="tag-pill">Sarcopenia</span>
         <span class="tag-pill">Doenças osteometabólicas</span>
-        <span class="tag-pill">Ciatalgia</span>
-        <span class="tag-pill">Lombociatalgia</span>
         <span class="tag-pill">Torcicolo</span>
         <span class="tag-pill">Meningomielocele</span>
       </div>
