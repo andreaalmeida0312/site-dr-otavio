@@ -41,6 +41,7 @@
   // Onde, na página, o visitante clicou (para saber qual botão traz mais contatos)
   function localDoClique(el) {
     if (el.closest('.floating-cta')) return 'flutuante';
+    if (el.closest('.hd-aside')) return 'lateral';
     if (el.closest('.mobile-menu')) return 'menu_celular';
     if (el.closest('.header-cta-mobile')) return 'cabecalho_celular';
     if (el.closest('.header-cta, header, .site-header')) return 'cabecalho';
