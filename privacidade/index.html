@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/icons/v2/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="/icons/v2/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/icons/v2/favicon-96.png">
+<link rel="icon" type="image/png" sizes="144x144" href="/icons/v2/favicon-144.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icons/v2/icon-192.png">
+<link rel="apple-touch-icon" href="/icons/v2/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<!-- Google tag (gtag.js): carregada por consentimento.js só depois do aceite -->
+<script src="/assets/consentimento.js?v=1" defer></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  // Modo teste: ?teste=1 desliga o envio de dados (Google Ads e GA4) neste navegador; ?teste=0 volta ao normal
+  var modoTeste = false;
+  try {
+    var qTeste = new URLSearchParams(location.search).get('teste');
+    if (qTeste === '1') localStorage.setItem('modo_teste', '1');
+    if (qTeste === '0') localStorage.removeItem('modo_teste');
+    modoTeste = localStorage.getItem('modo_teste') === '1';
+  } catch (e) {}
+  if (modoTeste) {
+    window['ga-disable-G-1HES65MM4S'] = true;
+    document.addEventListener('DOMContentLoaded', function () {
+      var b = document.createElement('div');
+      b.textContent = 'MODO TESTE: nada é enviado ao Google. Para sair, abra o site com ?teste=0';
+      b.style.cssText = 'position:fixed;top:0;left:0;right:0;z-index:99999;background:#b00020;color:#fff;font:600 12px/1.3 sans-serif;text-align:center;padding:6px 8px';
+      document.body.appendChild(b);
+    });
+  }
+  function gtag(){ if (!modoTeste) dataLayer.push(arguments); }
+  gtag('js', new Date());
+  // Página de saúde: não coletar sinais de personalização de anúncios
+  gtag('set', 'allow_ad_personalization_signals', false);
+  gtag('config', 'AW-18476924700');
+  gtag('config', 'G-1HES65MM4S');
+
+  // Onde, na página, o visitante clicou (para saber qual botão traz mais contatos)
+  function localDoClique(el) {
+    if (el.closest('.floating-cta')) return 'flutuante';
+    if (el.closest('.mobile-menu')) return 'menu_celular';
+    if (el.closest('.header-cta-mobile')) return 'cabecalho_celular';
+    if (el.closest('.header-cta, header, .site-header')) return 'cabecalho';
+    if (el.closest('.hero')) return 'topo';
+    if (el.closest('.final, .cta-final')) return 'faixa_final';
+    if (el.closest('footer')) return 'rodape';
+    var s = el.closest('section[id], section[class]');
+    return s ? 'secao_' + (s.id || String(s.className).split(' ')[0]) : 'outro';
+  }
+  function aparelho() { return window.matchMedia('(max-width:1180px)').matches ? 'celular_ou_tablet' : 'computador'; }
+
+  // Conversão "Clique WhatsApp": dispara em qualquer link para wa.me
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest) return;
+    var link = e.target.closest('a[href*="wa.me"]');
+    if (link) {
+      gtag('event', 'whatsapp_click', {local: localDoClique(link), pagina: location.pathname, aparelho: aparelho()});
+      gtag('event', 'conversion', {'send_to': 'AW-18476924700/YLMqCKGy_IYdEJz-vepE'});
+      return;
+    }
+    if (e.target.closest('a[href*="doctoralia"]:not([data-sem-conv])')) {
+      gtag('event', 'doctoralia_click', {local: localDoClique(e.target.closest('a[href*="doctoralia"]:not([data-sem-conv])')), pagina: location.pathname});
+      gtag('event', 'conversion', {'send_to': 'AW-18476924700/M-wbCPSwjYsdEJz-vepE'});
+      return;
+    }
+    // Uso do menu: abrir o menu do celular, abrir uma lista e clicar nos itens
+    var tog = e.target.closest('#menuToggle');
+    if (tog) { gtag('event', 'menu_aberto', {tipo: 'celular', pagina: location.pathname}); return; }
+    var dd = e.target.closest('.nav-dropdown-trigger, .mobile-dropdown-trigger');
+    if (dd) { gtag('event', 'menu_lista_aberta', {item: (dd.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 40), aparelho: aparelho(), pagina: location.pathname}); return; }
+    var nav = e.target.closest('.main-nav a, .mobile-menu a, .nav-dropdown-panel a');
+    if (nav) { gtag('event', 'menu_clique', {item: (nav.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 40), aparelho: aparelho(), pagina: location.pathname}); }
+  }, true);
+</script>
+<title>Privacidade e cookies | Dr. Otávio Vitório</title>
+<meta name="description" content="O que o site do Dr. Otávio Vitório coleta, para quê, e como aceitar, recusar ou mudar a sua escolha sobre cookies.">
+<link rel="canonical" href="https://drotaviovitorio.com.br/privacidade/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Privacidade e cookies | Dr. Otávio Vitório">
+<meta property="og:description" content="O que o site do Dr. Otávio Vitório coleta, para quê, e como aceitar, recusar ou mudar a sua escolha sobre cookies.">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://drotaviovitorio.com.br/privacidade/">
+<meta property="og:image" content="https://drotaviovitorio.com.br/images/og/home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="Dr. Otávio Vitório">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://drotaviovitorio.com.br/images/og/home.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"></noscript>
+<style>
+  :root{
+    --ardosia:#243B4A;
+    --cobre:#A66D45;
+    --cobre-btn:#94603A;
+    --cobre-btn-hover:#7F5030;
+    --cobre-claro:#C28A61;
+    --cinza:#AEB6BA;
+    --off-white:#F2F3F1;
+    --preto-azulado:#243B4A;
+    --aco:#5B7180;
+    --areia:#D6D1C8;
+    --branco:#FFFFFF;
+    --maxw:1120px;
+    --radius:2px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Inter',system-ui,sans-serif;
+    color:var(--ardosia);
+    background:var(--off-white);
+    line-height:1.65;
+    font-size:1.0625rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{display:block; max-width:100%; height:auto;}
+  a{color:inherit;}
+  h1,h2,h3{font-family:'Sora',system-ui,sans-serif; font-weight:600; color:var(--ardosia); line-height:1.15; text-wrap:balance;}
+  a:focus-visible{outline:3px solid var(--cobre-claro); outline-offset:3px;}
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 24px;}
+  .eyebrow{
+    font-family:'Sora',sans-serif; font-size:.74rem; letter-spacing:.18em; text-transform:uppercase;
+    color:var(--cobre); font-weight:600; margin-bottom:14px;
+  }
+  section{padding:72px 0;}
+  h2{font-size:clamp(1.6rem,3.2vw,2.2rem); margin-bottom:18px;}
+  .section-lead{color:var(--aco); max-width:62ch; margin-bottom:36px;}
+
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:10px;
+    font-family:'Sora',sans-serif; font-weight:600; font-size:1rem;
+    padding:16px 26px; border-radius:var(--radius); text-decoration:none;
+    transition:background .15s, border-color .15s, color .15s;
+    min-height:52px;
+  }
+  .btn-primary{background:var(--cobre-btn); color:var(--branco);}
+  .btn-primary:hover{background:var(--cobre-btn-hover);}
+  .btn-ghost{border:1.5px solid rgba(242,243,241,.5); color:var(--off-white);}
+  .btn-ghost:hover{border-color:var(--off-white);}
+
+  header.top{background:var(--preto-azulado); color:var(--off-white);}
+  header.top .wrap{display:flex; align-items:center; justify-content:space-between; gap:16px; height:68px;}
+  .brand{font-family:'Sora',sans-serif; font-weight:600; font-size:1.05rem; text-decoration:none; letter-spacing:.01em;}
+  .brand small{display:block; font-family:'Inter',sans-serif; font-weight:400; font-size:.72rem; color:var(--cinza); letter-spacing:.04em;}
+  header.top .btn{padding:10px 18px; min-height:44px; font-size:.92rem;}
+  .top-link{font-size:.9rem; color:var(--cinza); text-decoration:none; margin-left:auto; margin-right:18px; white-space:nowrap;}
+  .top-link:hover{color:var(--off-white);}
+
+  .hero{background:linear-gradient(160deg,var(--preto-azulado) 0%,var(--ardosia) 100%); color:var(--off-white); padding:64px 0 68px;}
+  .hero h1{color:var(--off-white); font-size:clamp(2rem,4.6vw,3.1rem); margin-bottom:20px; max-width:20ch;}
+  .hero .lead{color:#D3D9DC; font-size:1.12rem; max-width:56ch;}
+  .creds{display:flex; flex-wrap:wrap; gap:10px 26px; margin-top:30px; padding-top:24px; border-top:1px solid rgba(174,182,186,.28); font-size:.88rem; color:var(--cinza);}
+  .creds strong{display:block; color:var(--off-white); font-weight:600; font-size:.92rem;}
+
+  .alt{background:var(--branco);}
+
+  .pub-list{display:grid; gap:22px;}
+  .pub{background:var(--branco); border-top:3px solid var(--cobre); padding:28px 30px;}
+  .alt .pub{background:var(--off-white);}
+  .pub .meta{font-family:'Sora',sans-serif; font-size:.74rem; letter-spacing:.14em; text-transform:uppercase; color:var(--cobre); font-weight:600; margin-bottom:10px;}
+  .pub h3{font-size:1.2rem; line-height:1.3; margin-bottom:10px;}
+  .pub p{color:var(--aco); font-size:.93rem;}
+  .pub a.doi{display:inline-block; margin-top:14px; font-family:'Sora',sans-serif; font-size:.82rem; font-weight:600; color:var(--cobre-btn); text-decoration:none; border-bottom:1px solid rgba(148,96,58,.4); padding-bottom:2px;}
+  .pub a.doi:hover{color:var(--cobre-btn-hover);}
+
+  .book{display:grid; grid-template-columns:240px 1fr; gap:44px; align-items:start;}
+  .book img{width:100%; max-width:240px; border-radius:var(--radius); box-shadow:0 18px 40px -18px rgba(27,36,42,.5);}
+  .book h3{font-size:1.35rem; margin-bottom:6px;}
+  .book .sub{color:var(--aco); font-size:.95rem; margin-bottom:22px;}
+  .chapters{list-style:none;}
+  .chapters li{display:flex; justify-content:space-between; gap:20px; padding:14px 0; border-bottom:1px solid var(--areia);}
+  .chapters li:first-child{border-top:1px solid var(--areia);}
+  .chapters span{color:var(--aco); font-size:.9rem; white-space:nowrap;}
+
+  .events{list-style:none; display:grid; gap:0; max-width:860px;}
+  .events li{padding:20px 0; border-bottom:1px solid var(--areia);}
+  .events li:first-child{border-top:1px solid var(--areia);}
+  .events strong{display:block; font-family:'Sora',sans-serif; font-weight:600; font-size:1.02rem; margin-bottom:4px;}
+  .events .when{font-size:.84rem; color:var(--cobre); font-weight:600; letter-spacing:.04em;}
+  .events p{color:var(--aco); font-size:.93rem; margin-top:6px;}
+  .events ul{margin:8px 0 0 18px; color:var(--aco); font-size:.9rem;}
+  .events ul li{padding:3px 0; border:0;}
+
+  .gallery-head{display:flex; align-items:flex-end; justify-content:space-between; gap:16px; margin-bottom:26px;}
+  .gallery-head h2{margin-bottom:0;}
+  .gallery-nav{display:flex; gap:8px; flex:none;}
+  .gallery-nav button{width:40px; height:40px; border-radius:50%; border:1.5px solid var(--cobre); background:transparent; color:var(--cobre); font-size:1.3rem; line-height:1; cursor:pointer; transition:background .15s, color .15s;}
+  .gallery-nav button:hover{background:var(--cobre); color:var(--branco);}
+  .gallery{
+    display:flex; gap:20px; overflow-x:auto; overflow-y:hidden; padding-bottom:12px; scroll-snap-type:x proximity;
+    scroll-behavior:smooth; -webkit-overflow-scrolling:touch; scrollbar-width:thin; scrollbar-color:var(--cobre) transparent;
+  }
+  .gallery::-webkit-scrollbar{height:5px;}
+  .gallery::-webkit-scrollbar-thumb{background:var(--cobre); border-radius:10px;}
+  .gallery img{flex:0 0 240px; width:240px; aspect-ratio:4/5; object-fit:cover; border-radius:var(--radius); scroll-snap-align:start;}
+
+  .final{background:linear-gradient(160deg,var(--preto-azulado) 0%,var(--ardosia) 100%); color:var(--off-white); text-align:center;}
+  .final h2{color:var(--off-white); margin-inline:auto; max-width:22ch;}
+  .final p{color:#D3D9DC; max-width:52ch; margin:0 auto 30px;}
+  .final .cta-row{display:flex; flex-wrap:wrap; gap:14px; justify-content:center;}
+
+  footer{background:var(--preto-azulado); color:var(--cinza); padding:36px 0; font-size:.86rem;}
+  footer p+p{margin-top:8px;}
+  footer a{color:var(--off-white);}
+
+  .floating-cta{
+    position:fixed; right:24px; bottom:24px; z-index:150;
+    display:flex; align-items:center; gap:10px;
+    background:#4A7C59; color:#fff; padding:15px 24px; border-radius:32px; text-decoration:none;
+    font-family:'Sora',sans-serif; font-weight:600; font-size:.85rem;
+    box-shadow:0 16px 34px -8px rgba(74,124,89,.45);
+    transition:transform .2s ease, background .2s ease;
+  }
+  .floating-cta:hover{background:#3D6749; transform:translateY(-2px);}
+  .floating-cta svg{width:19px; height:19px; flex:none;}
+  @media(max-width:560px){ .floating-cta span{display:none;} .floating-cta{padding:15px; border-radius:50%;} }
+
+  @media (max-width:899px){
+    section{padding:52px 0;}
+    .hero{padding:44px 0 48px;}
+    .book{grid-template-columns:1fr; gap:28px;}
+    .book img{max-width:200px;}
+    .gallery-nav{display:none;}
+    .gallery img{flex-basis:200px; width:200px;}
+    header.top .btn{display:none;}
+  }
+  @media (max-width:520px){
+    .chapters li{flex-direction:column; gap:2px;}
+    .pub{padding:24px 22px;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    *{transition:none !important;}
+  }
+  .floating-cta{transition:opacity .25s ease, transform .2s ease, background .2s ease;}
+  .floating-cta.is-away{opacity:0; pointer-events:none; transform:translateY(10px);}
+  /* celular: botões do topo e do convite final com a mesma largura */
+  @media (max-width:560px){ .cta-row > a{flex:1 1 100%; text-align:center;} }
+  .priv{max-width:760px;} .priv h2{font-size:1.45rem; margin:38px 0 10px;} .priv h2:first-child{margin-top:0;} .priv p, .priv ul{margin:0 0 14px;} .priv ul{padding-left:20px;} .priv li{margin-bottom:8px;} .priv a{color:var(--cobre-btn); text-decoration:underline;} .priv button{border:0; cursor:pointer;} .priv .btn-primary{color:#fff;}
+</style>
+<link rel="stylesheet" href="/assets/cabecalho.css?v=5">
+<link rel="stylesheet" href="/assets/premium.css?v=7">
+</head>
+<body>
+
+<header id="siteHeader" class="site-header">
+  <a href="/" class="logo"><span class="mono-photo"><img src="/images/dr-otavio.jpg" alt="" width="40" height="60"></span><span class="mono"><svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="20" cy="20" r="13" stroke="#A66D45" stroke-width="1.6" stroke-dasharray="64 18" transform="rotate(-52 20 20)"/><path d="M11 12 L20 27 L29 12" stroke="#243B4A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span> Otávio Vitório</a>
+  <nav class="main-nav" aria-label="Menu principal">
+    <a href="/">Página inicial</a>
+    <div class="nav-dropdown">
+      <button class="nav-dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">
+        Problemas de coluna
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="nav-dropdown-panel">
+        <div class="nav-dropdown-panel-inner">
+          <a href="/escoliose/">Escoliose</a>
+          <a href="/cifose/">Cifose</a>
+          <a href="/hernia-de-disco/">Hérnia de disco</a>
+          <a href="/dor-cervical/">Dor cervical</a>
+          <a href="/dor-lombar/">Dor lombar</a>
+          <a href="/estenose-do-canal/">Estenose do canal</a>
+          <a href="/doenca-discal-degenerativa/">Doença discal degenerativa</a>
+          <a href="/sindrome-facetaria-lombar/">Síndrome facetária lombar</a>
+          <a href="/espondilolistese/">Espondilolistese</a>
+          <a href="/fratura-processo-transverso/">Fratura do processo transverso</a>
+        </div>
+      </div>
+    </div>
+    <div class="nav-dropdown">
+      <button class="nav-dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">
+        Tratamentos
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="nav-dropdown-panel">
+        <div class="nav-dropdown-panel-inner">
+          <a href="/infiltracao-na-coluna/">Infiltração na coluna</a>
+          <a href="/coletes-para-coluna/">Coletes para coluna</a>
+          <a href="/tratamentos/"><strong>Ver todos os tratamentos</strong></a>
+        </div>
+      </div>
+    </div>
+    <a href="/guia/">Guia ilustrado</a>
+    <div class="nav-dropdown">
+      <button class="nav-dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">
+        Sobre
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="nav-dropdown-panel">
+        <div class="nav-dropdown-panel-inner">
+        </div>
+      </div>
+    </div>
+  </nav>
+  <a class="header-cta" href="https://wa.me/5531986535956?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Ot%C3%A1vio%20Vit%C3%B3rio." target="_blank" rel="noopener">Agendar consulta</a>
+  <a class="header-cta-mobile" href="https://wa.me/5531986535956?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Ot%C3%A1vio%20Vit%C3%B3rio." target="_blank" rel="noopener">Agendar</a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false"><span class="mt-lines"><span></span><span></span><span></span></span><span class="mt-label">Menu</span></button>
+</header>
+
+<nav class="mobile-menu" id="mobileMenu" aria-label="Menu mobile">
+  <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Fechar menu">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="5" y1="5" x2="19" y2="19"/><line x1="19" y1="5" x2="5" y2="19"/></svg>
+  </button>
+  <a href="/">Página inicial</a>
+  <a href="/guia/">Guia ilustrado</a>
+  <div class="mobile-dropdown">
+    <button class="mobile-dropdown-trigger" type="button" aria-expanded="false">
+      Tratamentos
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="mobile-dropdown-panel">
+      <a href="/infiltracao-na-coluna/">Infiltração na coluna</a>
+      <a href="/coletes-para-coluna/">Coletes para coluna</a>
+      <a href="/tratamentos/"><strong>Ver todos os tratamentos</strong></a>
+    </div>
+  </div>
+  <div class="mobile-dropdown">
+    <button class="mobile-dropdown-trigger" type="button" aria-expanded="false">
+      Problemas de coluna
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="mobile-dropdown-panel">
+      <a href="/escoliose/">Escoliose</a>
+      <a href="/cifose/">Cifose</a>
+      <a href="/hernia-de-disco/">Hérnia de disco</a>
+      <a href="/dor-cervical/">Dor cervical</a>
+      <a href="/dor-lombar/">Dor lombar</a>
+      <a href="/estenose-do-canal/">Estenose do canal</a>
+      <a href="/doenca-discal-degenerativa/">Doença discal degenerativa</a>
+      <a href="/sindrome-facetaria-lombar/">Síndrome facetária lombar</a>
+      <a href="/espondilolistese/">Espondilolistese</a>
+      <a href="/fratura-processo-transverso/">Fratura do processo transverso</a>
+    </div>
+  </div>
+  <a class="header-cta" href="https://wa.me/5531986535956?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Ot%C3%A1vio%20Vit%C3%B3rio." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+</nav>
+
+<main>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow" style="color:var(--cobre-claro)">Seus dados</p>
+    <h1>Privacidade e cookies</h1>
+    <p class="lead">O que este site coleta, para quê, e como você controla. Atualizado em 31 de dezembro de 2026.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap priv">
+    <h2>Quem é o responsável</h2>
+    <p>Dr. Otávio Vitório (Otávio Vitório Alvarenga Pereira), ortopedista e cirurgião de coluna, CRM-MG 86882, RQE 62889. Consultório: Rua Jaceguai, 208, sala 708, Prado, Belo Horizonte/MG.</p>
+    <p>Para assuntos sobre seus dados, escreva para <a href="mailto:otaviocoluna@gmail.com">otaviocoluna@gmail.com</a>.</p>
+
+    <h2>Quando você só visita o site</h2>
+    <ul>
+      <li>O site não tem cadastro nem formulário.</li>
+      <li>A hospedagem do site (GitHub Pages) registra o endereço IP dos visitantes, por segurança.</li>
+      <li>As letras do site vêm do Google Fonts: seu navegador as pede aos servidores do Google, que recebem o seu endereço IP.</li>
+      <li>O mapa do Google só carrega se você tocar em “Ver mapa aqui”.</li>
+      <li>Sem o seu aceite, o Google Analytics e o Google Ads não são carregados.</li>
+    </ul>
+
+    <h2>Se você aceitar os cookies</h2>
+    <p>Ligamos duas ferramentas do Google:</p>
+    <ul>
+      <li><strong>Google Analytics:</strong> mostra quantas pessoas visitam o site, quais páginas abrem, em quais botões tocam, o tipo de aparelho e a região aproximada. Cookies <em>_ga</em> e <em>_ga_*</em>, que duram até 2 anos.</li>
+      <li><strong>Google Ads:</strong> mostra se uma visita que veio de um anúncio terminou em um toque no WhatsApp ou na Doctoralia. Cookies <em>_gcl_au</em> e <em>_gcl_aw</em>, que duram cerca de 90 dias.</li>
+    </ul>
+    <p>No Google Analytics, o prazo configurado para guardar os registros de cada ação é de 2 meses, e os de cada visitante, de até 14 meses.</p>
+    <p>Como o site fala de problemas de coluna, o endereço de uma página visitada pode indicar um interesse de saúde. Por isso o site está configurado para não enviar sinais de personalização de anúncios.</p>
+
+    <h2>WhatsApp, Doctoralia e redes sociais</h2>
+    <p>Os botões levam a serviços de outras empresas, com regras próprias de privacidade. O que você escreve pelo WhatsApp é usado para responder e agendar a sua consulta.</p>
+
+    <h2>Por que podemos tratar esses dados</h2>
+    <p>Os cookies de estatísticas e de anúncios dependem do seu consentimento. Os registros técnicos necessários para o site funcionar com segurança se apoiam no legítimo interesse, como prevê a Lei Geral de Proteção de Dados (Lei 13.709/2018, a LGPD).</p>
+
+    <h2>Com quem os dados são compartilhados</h2>
+    <p>Com o Google e o GitHub, que fornecem as ferramentas e a hospedagem citadas acima e podem guardar dados em servidores fora do Brasil.</p>
+
+    <h2>Seus direitos</h2>
+    <p>Pela LGPD, você pode pedir a confirmação de que tratamos seus dados, o acesso, a correção, a exclusão e informações sobre o compartilhamento, além de retirar o consentimento. Escreva para <a href="mailto:otaviocoluna@gmail.com">otaviocoluna@gmail.com</a>. Você também pode procurar a Autoridade Nacional de Proteção de Dados (ANPD).</p>
+
+    <h2 id="escolha">Sua escolha sobre cookies</h2>
+    <p data-cc-estado>Você ainda não escolheu.</p>
+    <p><button type="button" class="btn btn-primary" data-cc-mudar>Mudar minha escolha</button></p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong style="color:var(--off-white);">Dr. Otávio Vitório</strong> · Ortopedista e cirurgião de coluna · CRM-MG 86882 · RQE 62889</p>
+    <p>Este conteúdo tem caráter informativo e não substitui a consulta médica.</p>
+    <p>Consultório: Rua Jaceguai, 208, sala 708, Prado, Belo Horizonte/MG · <a href="/ortopedista-coluna-belo-horizonte/">Ortopedista de coluna em Belo Horizonte</a> · <a href="/privacidade/">Privacidade e cookies</a></p>
+    <div class="footer-social" aria-label="Dr. Otávio Vitório na internet">
+      <a href="https://www.instagram.com/drotaviovitorio/" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>Instagram @drotaviovitorio</a>
+      <a href="https://www.doctoralia.com.br/perfil/otavio-vitorio-2" target="_blank" rel="noopener me" data-sem-conv="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M14.6 7.5v9M14.6 12.6a3.1 3.1 0 1 1-6.2 0 3.1 3.1 0 0 1 6.2 0z" stroke-linecap="round"/></svg>Doctoralia</a>
+      <a href="https://www.google.com/maps?cid=15562236128671724262&amp;hl=pt-BR" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 21s-6.5-5.7-6.5-11a6.5 6.5 0 0 1 13 0c0 5.3-6.5 11-6.5 11z" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.4"/></svg>Avaliações no Google</a>
+    </div>
+    <p>© 2026 Dr. Otávio Vitório · <a href="/">drotaviovitorio.com.br</a></p>
+  </div>
+</footer>
+
+
+<script src="/assets/cabecalho.js?v=1" defer></script>
+</body>
+</html>
