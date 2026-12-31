@@ -47,7 +47,7 @@
     if (!alvo) return;
     var e = ler();
     alvo.textContent = e === 'aceito' ? 'Você aceitou os cookies.'
-      : e === 'recusado' ? 'Você recusou os cookies.'
+      : e === 'recusado' ? 'Você rejeitou: ficam só os cookies essenciais.'
       : 'Você ainda não escolheu.';
   }
 
@@ -70,9 +70,9 @@
     caixa.setAttribute('role', 'region');
     caixa.setAttribute('aria-label', 'Aviso de cookies');
     caixa.innerHTML =
-      '<p>Usamos cookies do Google para contar visitas e cliques e para medir nossos anúncios. ' +
-      'Eles só são ligados se você aceitar. <a href="/privacidade/">Saiba mais</a></p>' +
-      '<div class="cc-botoes"><button type="button" data-cc="recusado">Recusar</button>' +
+      '<p>Usamos cookies para garantir que você tenha a melhor experiência e para melhorar nossos serviços. ' +
+      'Ao aceitar, você garante o acesso a todas as funções do site e nos ajuda a medir nossos anúncios.</p>' +
+      '<div class="cc-botoes"><button type="button" data-cc="recusado">Rejeitar</button>' +
       '<button type="button" data-cc="aceito">Aceitar</button></div>';
     document.body.appendChild(caixa);
     document.documentElement.classList.add('cc-aberto');
